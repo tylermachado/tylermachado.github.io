@@ -24,16 +24,16 @@
   </script>
 
 <div class={`flex gap-2 ${className}`}>
-  <a href='https://www.linkedin.com/in/tylermachado/' target='_blank' rel='noopener noreferrer'>
-    <Fa6BrandsLinkedin class={iconClasses} />
+  <a href='https://www.linkedin.com/in/tylermachado/' aria-label='LinkedIn' target='_blank' rel='noopener noreferrer'>
+    <Fa6BrandsLinkedin class={iconClasses} aria-hidden="true" />
   </a>
-  <a href='//github.com/tylermachado' target='_blank' rel='noopener noreferrer'>
-    <Fa6BrandsSquareGithub class={iconClasses} />
+  <a href='//github.com/tylermachado' aria-label='GitHub' target='_blank' rel='noopener noreferrer'>
+    <Fa6BrandsSquareGithub class={iconClasses} aria-hidden="true" />
   </a>
-  <a href='https://www.behance.net/tymastudio' target='_blank' rel='noopener noreferrer'>
-    <Fa6BrandsSquareBehance class={iconClasses} />
+  <a href='https://www.behance.net/tymastudio' aria-label='Behance' target='_blank' rel='noopener noreferrer'>
+    <Fa6BrandsSquareBehance class={iconClasses} aria-hidden="true" />
   </a>
-  <a href='https://bsky.app/user/tylermachado.com' target='_blank' rel='noopener noreferrer'>
-    <Fa6BrandsSquareBluesky class={iconClasses} />
+  <a href='https://bsky.app/profile/tylermachado.com' aria-label='Bluesky' target='_blank' rel='noopener noreferrer'>
+    <Fa6BrandsSquareBluesky class={iconClasses} aria-hidden="true" />
   </a>
 </div>

@@ -9,13 +9,13 @@
 
 <div class="col-span-5">
   <h2>Contact</h2>
-  <p>I'm currently booking more freelance/contract/fractional work for 2026. Want to work together? Here's where you can find me:</p>
+  <p>Want to work together? Here's where you can find me:</p>
   <ul class="list-disc list-inside mt-4">
     <li><a href="mailto:tyler.machado@gmail.com">Email</a>
     </li>
     <li><a href="https://linkedin.com/in/tylermachado">LinkedIn</a></li>
     <li><a href="//github.com/tylermachado">GitHub</a></li>
-    <li><a href="//bsky.app/user/tylermachado.com">Bluesky</a></li>
+    <li><a href="//bsky.app/profile/tylermachado.com">Bluesky</a></li>
       </ul>
   
 </div>
